@@ -7,7 +7,7 @@ permettant d’effectuer des opérations mathématiques très simples.
 
 - Ada Lovelace <ada@mathfacile.fr>
 
-- Taha
+- Edsger Dijkstra <edsger@mathfacile.fr>
 
   2.remotes/origin/puissance
   remotes/origin/sinus
