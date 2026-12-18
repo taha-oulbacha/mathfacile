@@ -7,11 +7,11 @@ permettant d’effectuer des opérations mathématiques très simples.
 
 - Ada Lovelace <ada@mathfacile.fr>
 
--
+- Taha
 
-2.remotes/origin/puissance
-remotes/origin/sinus
-remotes/origin/trigonometrie
+  2.remotes/origin/puissance
+  remotes/origin/sinus
+  remotes/origin/trigonometrie
 
 3.  v1.0 , Fri Sep 28 11:24:06 2018 +0100
     v1.1 , Sun Feb 9 11:32:25 2020 +0100
